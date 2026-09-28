@@ -1,0 +1,4 @@
+# Large files are distributed as GitHub release assets
+output/candidate_pairs.tsv
+output/matching_results.tsv
+*.npy

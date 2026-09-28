@@ -1,0 +1,5 @@
+# GPU environment of the cross-encoder step (src/ce.py, src/ce_full.ipynb); the scores were produced with these
+# versions on two Tesla T4 GPUs. numpy and scikit-learn (validation AUC in the notebook) come with this environment.
+torch==2.10.0
+transformers==5.0.0
+polars==1.44.2
